@@ -1,4 +1,10 @@
-# Rôles 
+# Informations sur le projet
+
+## Choix de l'entreprise
+
+Une filiale de Coca Cola
+
+## Rôles 
 
 |Rôle|Personne|
 |--|--|
