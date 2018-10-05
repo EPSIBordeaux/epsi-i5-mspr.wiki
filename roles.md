@@ -2,7 +2,9 @@
 
 ## Choix de l'entreprise
 
-Une filiale de Coca Cola
+Une filiale de Coca Cola : **aloC acoC** (la caf)
+
+
 
 ## Rôles 
 
