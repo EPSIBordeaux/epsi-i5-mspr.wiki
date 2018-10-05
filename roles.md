@@ -8,7 +8,7 @@ Une filiale de Coca Cola
 
 |Rôle|Personne|
 |--|--|
-|Commercial||
+|Commercial|Sylvain METAYER|
 |Vente||
 |DRH||
 |Marketing||
